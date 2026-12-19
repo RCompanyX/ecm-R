@@ -6,6 +6,8 @@ This changelog tracks the tagged releases recorded in this repository.
 
 ## [Unreleased]
 
+## [v0.6.1-alpha] - 2026-12-19
+
 ### Added
 - Added a root-level [contributor guide](CONTRIBUTING.md) covering repository policy, NFSU2/Win-x86 development, OpenSpec workflow, runtime safety, validation, and compatibility boundaries.
 - Added `THIRD_PARTY_NOTICES.md` documenting OpenSpec `1.12.0` provenance and MIT terms for the modified `.opencode/commands/opsx-*.md` files while keeping ECM-R/ECM/BttrDrgn attribution separate.
@@ -309,3 +311,4 @@ This changelog tracks the tagged releases recorded in this repository.
 [v0.5.14-alpha]: https://github.com/RCompanyX/ecm-R/releases/tag/v0.5.14-alpha
 [v0.5.15-alpha]: https://github.com/RCompanyX/ecm-R/releases/tag/v0.5.15-alpha
 [v0.6.0-alpha]: https://github.com/RCompanyX/ecm-R/releases/tag/v0.6.0-alpha
+[v0.6.1-alpha]: https://github.com/RCompanyX/ecm-R/releases/tag/v0.6.1-alpha

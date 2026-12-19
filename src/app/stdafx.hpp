@@ -33,4 +33,4 @@
 
 #define __fartcall __fastcall
 
-#define VERSION "v0.6.0-alpha"
+#define VERSION "v0.6.1-alpha"

@@ -31,6 +31,7 @@ ECM-R supports separate `frontend_volume` and `ingame_volume` settings. Legacy `
 - [Building](BUILDING.md)
 - [Configuration Manual](CONFIGURATION.MD)
 - [Changelog](CHANGELOG.md)
+- [Contributing](CONTRIBUTING.md)
 
 ## Fork Status
 
@@ -178,7 +179,7 @@ MP1 is a legacy compatibility format and is not a primary QA target. Prefer MP2,
 - Can stop custom music during loading screens and resume normal playback flow afterward through the `stop_music_on_loading_screens` setting, which defaults to `true`
 - Allows custom music to continue through loading screens when `stop_music_on_loading_screens` is set to `false`
 - Includes validated muting for comic-style in-game movie sequences from the `Actions` overlay menu or the `[config]` `ingame_movie_muting` setting, enabled by default in fresh configurations
-- Guards game-loop, package, and playback callbacks until BASS device initialization is complete and after audio shutdown
+- Arms the D3D9 renderer capture before settings are loaded and waits until settings are ready before first-frame audio/overlay initialization; game-loop, package, and playback callbacks are guarded before BASS device initialization and after session shutdown
 - Keeps the original game files untouched while replacing or muting game music through the mod runtime
 
 ## Configuration
